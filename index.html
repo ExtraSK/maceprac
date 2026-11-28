@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MacePractice: The next generation of Minecraft mace PvP practice. Competitive duels, ranked gameplay, and tournaments.">
+  <title>MacePractice | Master the Art of Mace PvP</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="wrapper">
+
+    <header class="site-header">
+      <a href="#" class="logo" aria-label="MacePractice home">Mace<span>Practice</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#game-modes">Game Modes</a></li>
+        <li><a href="#combat">Combat</a></li>
+        <li><a href="#ranked">Ranked</a></li>
+        <li><a href="#community">Community</a></li>
+      </ul>
+    </header>
+
+    <section class="hero" id="home">
+      <h1>Master the Art of Mace PvP.</h1>
+      <p>The next generation of Minecraft mace PvP practice. Competitive duels, ranked gameplay and a community built on skill.</p>
+
+      <div class="ip-block">
+        <span class="ip-text" id="serverIp">spearmace.eu</span>
+        <button class="copy-btn" id="copyIpBtn" aria-label="Copy server IP to clipboard">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+          Copy IP
+        </button>
+        <span id="copyFeedback" class="copy-feedback" aria-live="polite"></span>
+      </div>
+
+      <div class="hero-actions">
+        <a href="#game-modes" class="btn btn-secondary">Explore Game Modes</a>
+      </div>
+    </section>
+
+    <section id="game-modes">
+      <div class="section-header">
+        <h2>Game Modes</h2>
+        <p>Choose your battlefield and sharpen your skills across multiple competitive formats.</p>
+      </div>
+      <div class="game-grid">
+        <div class="game-card">
+          <h3>Player Duels</h3>
+          <p>Fight other players in 1v1 matches using your preferred mace gamemode. Challenge friends, improve your mechanics and prove your skill.</p>
+        </div>
+        <div class="game-card">
+          <h3>Ranked Duels</h3>
+          <p>Compete against other players and climb the ranked leaderboard. Complete 3 to 5 placement matches to receive your initial Elo rating. Continue winning matches to increase your rating and establish yourself among the best players.</p>
+        </div>
+        <div class="game-card">
+          <h3>Drop Down Arenas</h3>
+          <p>Drop into competitive mace arenas where everyone receives the same kit. Available across Mace and Spear Mace gameplay.</p>
+        </div>
+        <div class="game-card">
+          <h3>Tournaments</h3>
+          <p>Participate in staff-hosted tournaments with rewards including exclusive ranks, custom roles and advertisements.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="combat">
+      <div class="section-header">
+        <h2>Combat &amp; Features</h2>
+        <p>Every category you need to master mace combat, from practice bots to a full ranked system.</p>
+      </div>
+      <ul class="feature-list">
+        <li>Mace PvP</li>
+        <li>Spear Mace</li>
+        <li>Spear Elytra</li>
+        <li>Practice Bots</li>
+        <li>Ranked System</li>
+        <li>Mace Submodes</li>
+      </ul>
+    </section>
+
+    <section id="ranked">
+      <div class="section-header">
+        <h2>Competitive Ranked</h2>
+        <p>Prove yourself across a full competitive season. Every match matters.</p>
+      </div>
+      <div class="ranked-grid">
+        <div class="ranked-item">
+          <h4>Elo Progression</h4>
+          <p>Win matches to climb the rating ladder. Losses adjust your Elo, so consistency is key.</p>
+        </div>
+        <div class="ranked-item">
+          <h4>Placement Matches</h4>
+          <p>Start with 3 to 5 placement matches to lock in your initial rating and launch your climb.</p>
+        </div>
+        <div class="ranked-item">
+          <h4>Competitive Matchmaking</h4>
+          <p>Face opponents of similar skill for fair and intense duels every time.</p>
+        </div>
+        <div class="ranked-item">
+          <h4>Ranked Leaderboards</h4>
+          <p>Track your position against the best. Leaderboard data will be available at launch.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="community">
+      <div class="section-header">
+        <h2>Join the Community</h2>
+        <p>Connect with other players, find scrims, and stay updated on events.</p>
+      </div>
+      <div class="community-links">
+        <a href="https://discord.gg/a4UqDSr8xa" class="community-link" target="_blank" rel="noopener noreferrer">Discord</a>
+        <a href="#" class="community-link" target="_blank" rel="noopener noreferrer">Store(coming soon)</a>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="credits">
+        <a href="https://extrask.site" class="credit-link" target="_blank" rel="noopener noreferrer">
+          <span>Made by ExtraSK</span>
+        </a>
+        <a href="https://site.diasmp.xyz" class="credit-link" target="_blank" rel="noopener noreferrer">
+          <span>Partnered with TrickPVP</span>
+        </a>
+      </div>
+      <div class="footer-note">
+        MacePractice &copy; 2026
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
